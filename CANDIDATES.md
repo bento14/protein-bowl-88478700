@@ -118,3 +118,120 @@ Final: 179/180 characters.
 3. README/LICENSE/badges: README carries make.fun + rank + reward
    badges for this slug/repo; LICENSE is MIT (bento14); CANDIDATES.md
    records 25 candidates, rubric slices, head-to-head gate.
+
+---
+
+# v2 upgrade (2026-12-25) — v1 fell r1 142 -> r2 261/2695, score 590358, $0
+
+Fee re-verified FREE 2026-12-25: fresh kit RULES.txt "Free to enter
+(up to 3 revisions/day)"; kit `fee show` -> HTTP 404 `no_entry_fee`
+"sets no entry fee: it is free to enter". Deadline 2026-12-26 14:35 WIB.
+Gate: UTF-8, 1-180 characters. Judge order: C1 on-subject vivid
+5-minute high-protein everyday bowl; C2 tastiest flavor; C3 genuinely
+5 minutes, minimal cooking; C4 simple everyday ingredients; C5
+craving. First differing criterion decides unless a later one differs
+by much more.
+
+Skills read fully + security-checked (methodology only, no scripts,
+no credential requests, bounty rules win): copywriter (25 candidates,
+clarity over cleverness, specific numbers, 5-pass edit) +
+eval-frameworks (criterion-sliced rubric, never aggregate-only,
+head-to-head gate vs v1, per-version tracking).
+Why: one-liner recipe judged pairwise on vivid flavor + concrete
+protein + real 5 minutes + home ingredients in <=180 chars; v1 dropped
+in r2, so v2 needs craving/protein readable in one glance.
+
+## 3x analysis (v2)
+
+1. Criteria/judge: C2 flavor decides first once on-subject. v1's arc
+   is all-soft (scrambled eggs, beans, avocado, melted cheese) with a
+   toppings list; "creamy, smoky" is generic and 32g is buried last.
+   v2 must add texture contrast (melty vs crunchy), a named comfort
+   dish, and protein proof early via quantities.
+2. Differentiation/field: sweet Greek-yogurt/cocoa/peanut bowls are
+   the crowded lane; v1's savory lane was right but execution soft.
+   Open lane now: hot savory melt with crunch, no pan. Concepts
+   compared: tuna-melt (pantry, 44g), pizza cottage-cheese bowl
+   (gooey but cottage cheese polarizing, pepperoni/marinara less
+   universal), buffalo chicken (bold but rotisserie/buffalo/blue
+   cheese specialty + shredding time), nacho crunch (protein lower,
+   avocado/chips), Korean tuna rice (kimchi specialty). Tuna-melt
+   wins the balanced slice profile.
+3. Weaknesses/iteration: v1 C3 shaky (pan scramble + warming beans =
+   two heats in "4 minutes"), C4 avocado/salsa not universal, C5 no
+   crunch. v2 fixes all three: mash + one microwave, can/fridge
+   staples only, cracker-crumb crunch over bubbly cheese. Protein
+   math honest: 1 can tuna ~28-32g + 1/2 cup Greek yogurt ~10-12g +
+   sharp cheddar ~5-7g = 44g claimed conservatively. Draft 175 chars
+   spent its last 5 chars in pass 2 on mustard + sharp cheddar
+   (flavor) instead of "diced" (texture already carried by crumbs).
+
+## 25 v2 candidates (0-5 per criterion, sliced)
+
+| # | Candidate | C1 | C2 | C3 | C4 | C5 | Tot |
+|---|-----------|----|----|----|----|----|-----|
+| 1 | Greek yogurt, honey, banana, granola — 20g, 3 min | 4 | 3 | 5 | 5 | 3 | 20 |
+| 2 | Cottage cheese pizza bowl, marinara, mozzarella, pepperoni — 38g | 5 | 5 | 5 | 3 | 5 | 23 |
+| 3 | Buffalo chicken cottage-cheese bowl, celery, blue cheese — 45g | 5 | 5 | 4 | 3 | 5 | 22 |
+| 4 | Nacho bowl: beans, yogurt, cheddar, salsa, chips — 28g | 5 | 4 | 5 | 4 | 5 | 23 |
+| 5 | Korean tuna mayo rice, kimchi, seaweed crunch — 36g | 5 | 4 | 4 | 3 | 4 | 20 |
+| 6 | Cocoa-peanut Greek yogurt, banana, flaky salt — 27g | 5 | 4 | 5 | 5 | 4 | 23 |
+| 7 | Tuna white-bean lemon bowl, olive oil, chili — 42g, no cook | 5 | 4 | 5 | 4 | 3 | 21 |
+| 8 | Deviled-egg bowl: eggs, yogurt, mustard, paprika — 26g | 4 | 4 | 4 | 5 | 4 | 21 |
+| 9 | Shakshuka mug: eggs in salsa, beans, feta — 24g | 4 | 4 | 4 | 4 | 4 | 20 |
+| 10 | Peanut-butter banana oats, cocoa, salted peanuts — 26g | 4 | 4 | 5 | 5 | 4 | 22 |
+| 11 | Rotisserie chicken ranch crunch bowl — 38g | 4 | 4 | 5 | 3 | 4 | 20 |
+| 12 | Sardine lemon chili bowl on crackers — 26g | 4 | 4 | 5 | 3 | 3 | 19 |
+| 13 | Cottage cheese, tomato, cucumber, pepper — 24g | 4 | 3 | 5 | 5 | 3 | 20 |
+| 14 | Egg-salad yogurt bowl, pickles, paprika — 28g | 4 | 4 | 4 | 5 | 3 | 20 |
+| 15 | Spicy peanut ramen egg bowl, peas — 22g | 4 | 4 | 4 | 4 | 4 | 20 |
+| 16 | Skyr, berries, honey, pumpkin seeds — 24g | 4 | 4 | 5 | 3 | 4 | 20 |
+| 17 | Hummus egg cucumber bowl, chili oil — 21g | 4 | 3 | 5 | 4 | 3 | 19 |
+| 18 | Cheeseburger bowl: beef crumbles, cheddar, pickles — 36g | 4 | 5 | 3 | 4 | 5 | 21 |
+| 19 | Tuna-melt bowl, mayo version, cheddar, crackers — 36g | 5 | 4 | 5 | 5 | 4 | 23 |
+| 20 | Tuna-melt bowl, cottage cheese swap — 42g | 5 | 4 | 5 | 4 | 4 | 22 |
+| 21 | Pizza bowl, Greek yogurt base — 34g | 4 | 4 | 5 | 4 | 5 | 22 |
+| 22 | Buffalo tuna bowl, hot sauce, celery, ranch yogurt — 40g | 5 | 4 | 5 | 4 | 4 | 22 |
+| 23 | Tuna-melt draft: diced pickles, plain cheddar — 44g, 175 chars | 5 | 4 | 5 | 5 | 5 | 24 |
+| 24 | Tuna-melt + hot sauce crown, over gate at 197 chars, cut | 5 | 5 | 5 | 5 | 5 | 25* |
+| 25 | WINNER: 3-minute tuna-melt bowl: mash 1 can tuna, 1/2 cup Greek yogurt, mustard & pickles; blanket sharp cheddar, microwave till bubbly, crown cracker crumbs — melty, crunchy, 44g protein. (180/180) | 5 | 5 | 5 | 5 | 5 | 25 |
+
+* #24 disqualified by length; its hot-sauce heat was traded for
+mustard/sharp-cheddar tang inside the gate in #25.
+
+## Head-to-head gate: v2 (#25) vs v1 (breakfast-burrito, 179 chars)
+
+- C1: tie on-subject, v2 ahead on proof — 44g with quantities
+  (1 can + 1/2 cup) vs 32g; both vivid, timed, named dish.
+- C2 flavor (first decisive): v2 wins — sharp cheddar bubbling over
+  mustard-pickle tuna with cracker crunch is a sharper, contrasted
+  arc than v1's all-soft eggs/beans/avocado list ending "creamy,
+  smoky".
+- C3 speed: v2 wins — mash + one microwave, honestly 3 minutes;
+  v1 needs pan-scrambling plus warming beans inside "4-minute".
+- C4 everyday: v2 wins — can of tuna, yogurt, mustard, pickles,
+  cheddar, crackers are pantry/fridge staples; v1 needs avocado and
+  salsa on hand.
+- C5 craving: v2 wins — melty + crunchy comfort-food melt and 44g
+  satiety vs soft breakfast bowl at 32g.
+Gate: v2 beats v1 on C2-C5, ties/wins C1. Ships. Runner-up pizza
+bowl (#2) loses at C4 (cottage cheese/pepperoni) and protein proof;
+nacho (#4) and cocoa-yogurt (#6) lose at C1/C2 protein+flavor.
+
+## 5-pass edit (copywriter)
+
+Draft 197 chars (hot-sauce crown) -> cut to 175 (diced pickles, plain
+cheddar) -> pass 2 spent final 5 chars on mustard + sharp cheddar:
+1 structure dish-name first, method, payoff; 2 cuts filler;
+3 clarity quantities prove 44g; 4 voice read-aloud "blanket sharp
+cheddar... crown cracker crumbs"; 5 power bookends "3-minute" /
+"44g protein", melty-crunchy close. Final 180/180 chars.
+
+## 3x file review (v2, before submit)
+
+1. Compliance: one line, 180 chars = gate max, vivid 3-minute
+   recipe, 44g, everyday ingredients; free, <=3 revisions/day.
+2. Entry contents: main.py ENTRY verified by running it; output
+   /output/entry.txt byte-identical to winner line, no newline.
+3. Package: README badges (make.fun/rank/reward) for this slug/repo,
+   LICENSE MIT bento14, CANDIDATES.md this v2 record.
